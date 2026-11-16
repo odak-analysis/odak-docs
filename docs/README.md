@@ -1,7 +1,13 @@
 # Documents
 
-| Folder      | Content                                   |
-|-------------|-------------------------------------------|
-| `proposal/` | Project Proposal sections (SE 4910)       |
+Project documents are written and reviewed together on Confluence (space ODAK). This folder keeps the versions that were submitted for the course.
 
-Documents are written and edited together on Confluence (space HASAT). Each author also commits their own section to this folder on their own Jira issue branch (e.g. `task/HST-2`) and opens a pull request, like any code change. This is required: work without commit history on a branch linked to a Jira issue is graded 0, and the advisor confirmed that document tasks need branches too. The review takes place in that pull request.
+| Folder      | Content                                              | Submitted  |
+|-------------|------------------------------------------------------|------------|
+| `proposal/` | Revised Project Proposal and its list of changes     | 23.10.2026 |
+| `sow/`      | Statement of Work                                    | 13.11.2026 |
+
+The files are Markdown exports and do not contain the figures. The full versions with figures are on Confluence:
+
+- Proposal: https://hasat.atlassian.net/wiki/spaces/O/pages/10649601/Proposal
+- Statement of Work: https://hasat.atlassian.net/wiki/spaces/O/pages/524325/Statement+of+Work
